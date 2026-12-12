@@ -1,0 +1,632 @@
+tokenizer,language,position,piece,bytes_hex,is_whole_text
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,1,All,416c6c,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,2, human,2068756d616e,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,3, beings,206265696e6773,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,4, are,20617265,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,5, born,20626f726e,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,6, free,2066726565,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,7, and,20616e64,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,8, equal,20657175616c,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,9, in,20696e,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,10, dignity,206469676e697479,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,11, and,20616e64,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,12, rights,20726967687473,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,13,.,2e,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,14, They,2054686579,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,15, are,20617265,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,16, endowed,20656e646f776564,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,17, with,2077697468,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,18, reason,20726561736f6e,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,19, and,20616e64,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,20, conscience,20636f6e736369656e6365,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,21, and,20616e64,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,22, should,2073686f756c64,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,23, act,20616374,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,24, towards,20746f7761726473,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,25, one,206f6e65,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,26, another,20616e6f74686572,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,27, in,20696e,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,28, a,2061,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,29, spirit,20737069726974,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,30, of,206f66,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,31, brother,2062726f74686572,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,32,hood,686f6f64,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",en,33,.,2e,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,1,人,e4baba,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,2,人,e4baba,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,3,生,e7949f,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,4,而,e8808c,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,5,自,e887aa,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,6,由,e794b1,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,7,，在,efbc8ce59ca8,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,8,,e5b0,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,9,,8a,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,10,,e4b8,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,11,,a5,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,12,和,e5928c,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,13,权,e69d83,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,14,利,e588a9,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,15,上,e4b88a,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,16,一,e4b880,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,17,,e5be,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,18,,8b,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,19,平,e5b9b3,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,20,等,e7ad89,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,21,。,e38082,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,22,他,e4bb96,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,23,们,e4bbac,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,24,,e8b5,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,25,,8b,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,26,有,e69c89,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,27,理,e79086,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,28,性,e680a7,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,29,和,e5928c,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,30,,e889,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,31,,af,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,32,心,e5bf83,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,33,，并,efbc8ce5b9b6,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,34,应,e5ba94,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,35,以,e4bba5,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,36,,e585,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,37,,84,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,38,,e5bc,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,39,,9f,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,40,关,e585b3,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,41,系,e7b3bb,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,42,的,e79a84,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,43,,e7b2,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,44,,be,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,45,,e7a5,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,46,,9e,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,47,相,e79bb8,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,48,对,e5afb9,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,49,待,e5be85,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zhs,50,。,e38082,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,1,人,e4baba,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,2,人,e4baba,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,3,生,e7949f,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,4,而,e8808c,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,5,自,e887aa,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,6,由,e794b1,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,7,，在,efbc8ce59ca8,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,8,,e5b0,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,9,,8a,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,10,,e5,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,11,,9a,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,12,,b4,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,13,和,e5928c,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,14,,e6ac,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,15,,8a,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,16,利,e588a9,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,17,上,e4b88a,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,18,一,e4b880,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,19,,e5be,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,20,,8b,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,21,平,e5b9b3,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,22,等,e7ad89,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,23,。,e38082,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,24,他,e4bb96,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,25,,e580,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,26,,91,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,27,,e8b3,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,28,,a6,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,29,有,e69c89,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,30,理,e79086,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,31,性,e680a7,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,32,和,e5928c,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,33,,e889,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,34,,af,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,35,心,e5bf83,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,36,，,efbc8c,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,37,,e4b8,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,38,,a6,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,39,,e6,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,40,,87,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,41,,89,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,42,以,e4bba5,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,43,,e585,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,44,,84,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,45,,e5bc,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,46,,9f,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,47,,e997,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,48,,9c,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,49,,e4bf,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,50,,82,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,51,的,e79a84,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,52,,e7b2,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,53,,be,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,54,,e7a5,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,55,,9e,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,56,相,e79bb8,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,57,,e5b0,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,58,,8d,0
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,59,待,e5be85,1
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",zht,60,。,e38082,1
+Meta Llama 3,en,1,All,416c6c,1
+Meta Llama 3,en,2, human,2068756d616e,1
+Meta Llama 3,en,3, beings,206265696e6773,1
+Meta Llama 3,en,4, are,20617265,1
+Meta Llama 3,en,5, born,20626f726e,1
+Meta Llama 3,en,6, free,2066726565,1
+Meta Llama 3,en,7, and,20616e64,1
+Meta Llama 3,en,8, equal,20657175616c,1
+Meta Llama 3,en,9, in,20696e,1
+Meta Llama 3,en,10, dignity,206469676e697479,1
+Meta Llama 3,en,11, and,20616e64,1
+Meta Llama 3,en,12, rights,20726967687473,1
+Meta Llama 3,en,13,.,2e,1
+Meta Llama 3,en,14, They,2054686579,1
+Meta Llama 3,en,15, are,20617265,1
+Meta Llama 3,en,16, endowed,20656e646f776564,1
+Meta Llama 3,en,17, with,2077697468,1
+Meta Llama 3,en,18, reason,20726561736f6e,1
+Meta Llama 3,en,19, and,20616e64,1
+Meta Llama 3,en,20, conscience,20636f6e736369656e6365,1
+Meta Llama 3,en,21, and,20616e64,1
+Meta Llama 3,en,22, should,2073686f756c64,1
+Meta Llama 3,en,23, act,20616374,1
+Meta Llama 3,en,24, towards,20746f7761726473,1
+Meta Llama 3,en,25, one,206f6e65,1
+Meta Llama 3,en,26, another,20616e6f74686572,1
+Meta Llama 3,en,27, in,20696e,1
+Meta Llama 3,en,28, a,2061,1
+Meta Llama 3,en,29, spirit,20737069726974,1
+Meta Llama 3,en,30, of,206f66,1
+Meta Llama 3,en,31, brother,2062726f74686572,1
+Meta Llama 3,en,32,hood,686f6f64,1
+Meta Llama 3,en,33,.,2e,1
+Meta Llama 3,zhs,1,人人,e4babae4baba,1
+Meta Llama 3,zhs,2,生,e7949f,1
+Meta Llama 3,zhs,3,而,e8808c,1
+Meta Llama 3,zhs,4,自由,e887aae794b1,1
+Meta Llama 3,zhs,5,，在,efbc8ce59ca8,1
+Meta Llama 3,zhs,6,尊,e5b08a,1
+Meta Llama 3,zhs,7,严,e4b8a5,1
+Meta Llama 3,zhs,8,和,e5928c,1
+Meta Llama 3,zhs,9,权,e69d83,1
+Meta Llama 3,zhs,10,利,e588a9,1
+Meta Llama 3,zhs,11,上,e4b88a,1
+Meta Llama 3,zhs,12,一,e4b880,1
+Meta Llama 3,zhs,13,律,e5be8b,1
+Meta Llama 3,zhs,14,平,e5b9b3,1
+Meta Llama 3,zhs,15,等,e7ad89,1
+Meta Llama 3,zhs,16,。,e38082,1
+Meta Llama 3,zhs,17,他们,e4bb96e4bbac,1
+Meta Llama 3,zhs,18,,e8b5,0
+Meta Llama 3,zhs,19,,8b,0
+Meta Llama 3,zhs,20,有,e69c89,1
+Meta Llama 3,zhs,21,理,e79086,1
+Meta Llama 3,zhs,22,性,e680a7,1
+Meta Llama 3,zhs,23,和,e5928c,1
+Meta Llama 3,zhs,24,良,e889af,1
+Meta Llama 3,zhs,25,心,e5bf83,1
+Meta Llama 3,zhs,26,，并,efbc8ce5b9b6,1
+Meta Llama 3,zhs,27,应,e5ba94,1
+Meta Llama 3,zhs,28,以,e4bba5,1
+Meta Llama 3,zhs,29,兄弟,e58584e5bc9f,1
+Meta Llama 3,zhs,30,关系,e585b3e7b3bb,1
+Meta Llama 3,zhs,31,的,e79a84,1
+Meta Llama 3,zhs,32,精神,e7b2bee7a59e,1
+Meta Llama 3,zhs,33,相,e79bb8,1
+Meta Llama 3,zhs,34,对,e5afb9,1
+Meta Llama 3,zhs,35,待,e5be85,1
+Meta Llama 3,zhs,36,。,e38082,1
+Meta Llama 3,zht,1,人人,e4babae4baba,1
+Meta Llama 3,zht,2,生,e7949f,1
+Meta Llama 3,zht,3,而,e8808c,1
+Meta Llama 3,zht,4,自由,e887aae794b1,1
+Meta Llama 3,zht,5,，在,efbc8ce59ca8,1
+Meta Llama 3,zht,6,尊,e5b08a,1
+Meta Llama 3,zht,7,,e59a,0
+Meta Llama 3,zht,8,,b4,0
+Meta Llama 3,zht,9,和,e5928c,1
+Meta Llama 3,zht,10,權,e6ac8a,1
+Meta Llama 3,zht,11,利,e588a9,1
+Meta Llama 3,zht,12,上,e4b88a,1
+Meta Llama 3,zht,13,一,e4b880,1
+Meta Llama 3,zht,14,律,e5be8b,1
+Meta Llama 3,zht,15,平,e5b9b3,1
+Meta Llama 3,zht,16,等,e7ad89,1
+Meta Llama 3,zht,17,。他,e38082e4bb96,1
+Meta Llama 3,zht,18,們,e58091,1
+Meta Llama 3,zht,19,,e8b3,0
+Meta Llama 3,zht,20,,a6,0
+Meta Llama 3,zht,21,有,e69c89,1
+Meta Llama 3,zht,22,理,e79086,1
+Meta Llama 3,zht,23,性,e680a7,1
+Meta Llama 3,zht,24,和,e5928c,1
+Meta Llama 3,zht,25,良,e889af,1
+Meta Llama 3,zht,26,心,e5bf83,1
+Meta Llama 3,zht,27,，並,efbc8ce4b8a6,1
+Meta Llama 3,zht,28,應,e68789,1
+Meta Llama 3,zht,29,以,e4bba5,1
+Meta Llama 3,zht,30,兄弟,e58584e5bc9f,1
+Meta Llama 3,zht,31,關,e9979c,1
+Meta Llama 3,zht,32,係,e4bf82,1
+Meta Llama 3,zht,33,的,e79a84,1
+Meta Llama 3,zht,34,精神,e7b2bee7a59e,1
+Meta Llama 3,zht,35,相,e79bb8,1
+Meta Llama 3,zht,36,對,e5b08d,1
+Meta Llama 3,zht,37,待,e5be85,1
+Meta Llama 3,zht,38,。,e38082,1
+OpenAI o200k_base (GPT-4o),en,1,All,416c6c,1
+OpenAI o200k_base (GPT-4o),en,2, human,2068756d616e,1
+OpenAI o200k_base (GPT-4o),en,3, beings,206265696e6773,1
+OpenAI o200k_base (GPT-4o),en,4, are,20617265,1
+OpenAI o200k_base (GPT-4o),en,5, born,20626f726e,1
+OpenAI o200k_base (GPT-4o),en,6, free,2066726565,1
+OpenAI o200k_base (GPT-4o),en,7, and,20616e64,1
+OpenAI o200k_base (GPT-4o),en,8, equal,20657175616c,1
+OpenAI o200k_base (GPT-4o),en,9, in,20696e,1
+OpenAI o200k_base (GPT-4o),en,10, dignity,206469676e697479,1
+OpenAI o200k_base (GPT-4o),en,11, and,20616e64,1
+OpenAI o200k_base (GPT-4o),en,12, rights,20726967687473,1
+OpenAI o200k_base (GPT-4o),en,13,.,2e,1
+OpenAI o200k_base (GPT-4o),en,14, They,2054686579,1
+OpenAI o200k_base (GPT-4o),en,15, are,20617265,1
+OpenAI o200k_base (GPT-4o),en,16, endowed,20656e646f776564,1
+OpenAI o200k_base (GPT-4o),en,17, with,2077697468,1
+OpenAI o200k_base (GPT-4o),en,18, reason,20726561736f6e,1
+OpenAI o200k_base (GPT-4o),en,19, and,20616e64,1
+OpenAI o200k_base (GPT-4o),en,20, conscience,20636f6e736369656e6365,1
+OpenAI o200k_base (GPT-4o),en,21, and,20616e64,1
+OpenAI o200k_base (GPT-4o),en,22, should,2073686f756c64,1
+OpenAI o200k_base (GPT-4o),en,23, act,20616374,1
+OpenAI o200k_base (GPT-4o),en,24, towards,20746f7761726473,1
+OpenAI o200k_base (GPT-4o),en,25, one,206f6e65,1
+OpenAI o200k_base (GPT-4o),en,26, another,20616e6f74686572,1
+OpenAI o200k_base (GPT-4o),en,27, in,20696e,1
+OpenAI o200k_base (GPT-4o),en,28, a,2061,1
+OpenAI o200k_base (GPT-4o),en,29, spirit,20737069726974,1
+OpenAI o200k_base (GPT-4o),en,30, of,206f66,1
+OpenAI o200k_base (GPT-4o),en,31, brother,2062726f74686572,1
+OpenAI o200k_base (GPT-4o),en,32,hood,686f6f64,1
+OpenAI o200k_base (GPT-4o),en,33,.,2e,1
+OpenAI o200k_base (GPT-4o),zhs,1,人人,e4babae4baba,1
+OpenAI o200k_base (GPT-4o),zhs,2,生,e7949f,1
+OpenAI o200k_base (GPT-4o),zhs,3,而,e8808c,1
+OpenAI o200k_base (GPT-4o),zhs,4,自由,e887aae794b1,1
+OpenAI o200k_base (GPT-4o),zhs,5,，在,efbc8ce59ca8,1
+OpenAI o200k_base (GPT-4o),zhs,6,尊,e5b08a,1
+OpenAI o200k_base (GPT-4o),zhs,7,严,e4b8a5,1
+OpenAI o200k_base (GPT-4o),zhs,8,和,e5928c,1
+OpenAI o200k_base (GPT-4o),zhs,9,权,e69d83,1
+OpenAI o200k_base (GPT-4o),zhs,10,利,e588a9,1
+OpenAI o200k_base (GPT-4o),zhs,11,上一,e4b88ae4b880,1
+OpenAI o200k_base (GPT-4o),zhs,12,律,e5be8b,1
+OpenAI o200k_base (GPT-4o),zhs,13,平,e5b9b3,1
+OpenAI o200k_base (GPT-4o),zhs,14,等,e7ad89,1
+OpenAI o200k_base (GPT-4o),zhs,15,。他,e38082e4bb96,1
+OpenAI o200k_base (GPT-4o),zhs,16,们,e4bbac,1
+OpenAI o200k_base (GPT-4o),zhs,17,赋,e8b58b,1
+OpenAI o200k_base (GPT-4o),zhs,18,有,e69c89,1
+OpenAI o200k_base (GPT-4o),zhs,19,理,e79086,1
+OpenAI o200k_base (GPT-4o),zhs,20,性,e680a7,1
+OpenAI o200k_base (GPT-4o),zhs,21,和,e5928c,1
+OpenAI o200k_base (GPT-4o),zhs,22,良,e889af,1
+OpenAI o200k_base (GPT-4o),zhs,23,心,e5bf83,1
+OpenAI o200k_base (GPT-4o),zhs,24,，并,efbc8ce5b9b6,1
+OpenAI o200k_base (GPT-4o),zhs,25,应,e5ba94,1
+OpenAI o200k_base (GPT-4o),zhs,26,以,e4bba5,1
+OpenAI o200k_base (GPT-4o),zhs,27,兄,e58584,1
+OpenAI o200k_base (GPT-4o),zhs,28,弟,e5bc9f,1
+OpenAI o200k_base (GPT-4o),zhs,29,关系,e585b3e7b3bb,1
+OpenAI o200k_base (GPT-4o),zhs,30,的,e79a84,1
+OpenAI o200k_base (GPT-4o),zhs,31,精神,e7b2bee7a59e,1
+OpenAI o200k_base (GPT-4o),zhs,32,相,e79bb8,1
+OpenAI o200k_base (GPT-4o),zhs,33,对,e5afb9,1
+OpenAI o200k_base (GPT-4o),zhs,34,待,e5be85,1
+OpenAI o200k_base (GPT-4o),zhs,35,。,e38082,1
+OpenAI o200k_base (GPT-4o),zht,1,人人,e4babae4baba,1
+OpenAI o200k_base (GPT-4o),zht,2,生,e7949f,1
+OpenAI o200k_base (GPT-4o),zht,3,而,e8808c,1
+OpenAI o200k_base (GPT-4o),zht,4,自由,e887aae794b1,1
+OpenAI o200k_base (GPT-4o),zht,5,，在,efbc8ce59ca8,1
+OpenAI o200k_base (GPT-4o),zht,6,尊,e5b08a,1
+OpenAI o200k_base (GPT-4o),zht,7,,e59a,0
+OpenAI o200k_base (GPT-4o),zht,8,,b4,0
+OpenAI o200k_base (GPT-4o),zht,9,和,e5928c,1
+OpenAI o200k_base (GPT-4o),zht,10,權,e6ac8a,1
+OpenAI o200k_base (GPT-4o),zht,11,利,e588a9,1
+OpenAI o200k_base (GPT-4o),zht,12,上一,e4b88ae4b880,1
+OpenAI o200k_base (GPT-4o),zht,13,律,e5be8b,1
+OpenAI o200k_base (GPT-4o),zht,14,平,e5b9b3,1
+OpenAI o200k_base (GPT-4o),zht,15,等,e7ad89,1
+OpenAI o200k_base (GPT-4o),zht,16,。他,e38082e4bb96,1
+OpenAI o200k_base (GPT-4o),zht,17,們,e58091,1
+OpenAI o200k_base (GPT-4o),zht,18,,e8b3,0
+OpenAI o200k_base (GPT-4o),zht,19,,a6,0
+OpenAI o200k_base (GPT-4o),zht,20,有,e69c89,1
+OpenAI o200k_base (GPT-4o),zht,21,理,e79086,1
+OpenAI o200k_base (GPT-4o),zht,22,性,e680a7,1
+OpenAI o200k_base (GPT-4o),zht,23,和,e5928c,1
+OpenAI o200k_base (GPT-4o),zht,24,良,e889af,1
+OpenAI o200k_base (GPT-4o),zht,25,心,e5bf83,1
+OpenAI o200k_base (GPT-4o),zht,26,，,efbc8c,1
+OpenAI o200k_base (GPT-4o),zht,27,並,e4b8a6,1
+OpenAI o200k_base (GPT-4o),zht,28,應,e68789,1
+OpenAI o200k_base (GPT-4o),zht,29,以,e4bba5,1
+OpenAI o200k_base (GPT-4o),zht,30,兄,e58584,1
+OpenAI o200k_base (GPT-4o),zht,31,弟,e5bc9f,1
+OpenAI o200k_base (GPT-4o),zht,32,關,e9979c,1
+OpenAI o200k_base (GPT-4o),zht,33,係,e4bf82,1
+OpenAI o200k_base (GPT-4o),zht,34,的,e79a84,1
+OpenAI o200k_base (GPT-4o),zht,35,精神,e7b2bee7a59e,1
+OpenAI o200k_base (GPT-4o),zht,36,相,e79bb8,1
+OpenAI o200k_base (GPT-4o),zht,37,對,e5b08d,1
+OpenAI o200k_base (GPT-4o),zht,38,待,e5be85,1
+OpenAI o200k_base (GPT-4o),zht,39,。,e38082,1
+Google Gemma 3,en,1,All,416c6c,1
+Google Gemma 3,en,2, human,2068756d616e,1
+Google Gemma 3,en,3, beings,206265696e6773,1
+Google Gemma 3,en,4, are,20617265,1
+Google Gemma 3,en,5, born,20626f726e,1
+Google Gemma 3,en,6, free,2066726565,1
+Google Gemma 3,en,7, and,20616e64,1
+Google Gemma 3,en,8, equal,20657175616c,1
+Google Gemma 3,en,9, in,20696e,1
+Google Gemma 3,en,10, dignity,206469676e697479,1
+Google Gemma 3,en,11, and,20616e64,1
+Google Gemma 3,en,12, rights,20726967687473,1
+Google Gemma 3,en,13,.,2e,1
+Google Gemma 3,en,14, They,2054686579,1
+Google Gemma 3,en,15, are,20617265,1
+Google Gemma 3,en,16, endowed,20656e646f776564,1
+Google Gemma 3,en,17, with,2077697468,1
+Google Gemma 3,en,18, reason,20726561736f6e,1
+Google Gemma 3,en,19, and,20616e64,1
+Google Gemma 3,en,20, conscience,20636f6e736369656e6365,1
+Google Gemma 3,en,21, and,20616e64,1
+Google Gemma 3,en,22, should,2073686f756c64,1
+Google Gemma 3,en,23, act,20616374,1
+Google Gemma 3,en,24, towards,20746f7761726473,1
+Google Gemma 3,en,25, one,206f6e65,1
+Google Gemma 3,en,26, another,20616e6f74686572,1
+Google Gemma 3,en,27, in,20696e,1
+Google Gemma 3,en,28, a,2061,1
+Google Gemma 3,en,29, spirit,20737069726974,1
+Google Gemma 3,en,30, of,206f66,1
+Google Gemma 3,en,31, brotherhood,2062726f74686572686f6f64,1
+Google Gemma 3,en,32,.,2e,1
+Google Gemma 3,zhs,1,人,e4baba,1
+Google Gemma 3,zhs,2,人生,e4babae7949f,1
+Google Gemma 3,zhs,3,而,e8808c,1
+Google Gemma 3,zhs,4,自由,e887aae794b1,1
+Google Gemma 3,zhs,5,，,efbc8c,1
+Google Gemma 3,zhs,6,在,e59ca8,1
+Google Gemma 3,zhs,7,尊,e5b08a,1
+Google Gemma 3,zhs,8,严,e4b8a5,1
+Google Gemma 3,zhs,9,和,e5928c,1
+Google Gemma 3,zhs,10,权利,e69d83e588a9,1
+Google Gemma 3,zhs,11,上一,e4b88ae4b880,1
+Google Gemma 3,zhs,12,律,e5be8b,1
+Google Gemma 3,zhs,13,平等,e5b9b3e7ad89,1
+Google Gemma 3,zhs,14,。,e38082,1
+Google Gemma 3,zhs,15,他们,e4bb96e4bbac,1
+Google Gemma 3,zhs,16,赋,e8b58b,1
+Google Gemma 3,zhs,17,有,e69c89,1
+Google Gemma 3,zhs,18,理,e79086,1
+Google Gemma 3,zhs,19,性和,e680a7e5928c,1
+Google Gemma 3,zhs,20,良,e889af,1
+Google Gemma 3,zhs,21,心,e5bf83,1
+Google Gemma 3,zhs,22,，,efbc8c,1
+Google Gemma 3,zhs,23,并,e5b9b6,1
+Google Gemma 3,zhs,24,应,e5ba94,1
+Google Gemma 3,zhs,25,以,e4bba5,1
+Google Gemma 3,zhs,26,兄弟,e58584e5bc9f,1
+Google Gemma 3,zhs,27,关系,e585b3e7b3bb,1
+Google Gemma 3,zhs,28,的精神,e79a84e7b2bee7a59e,1
+Google Gemma 3,zhs,29,相对,e79bb8e5afb9,1
+Google Gemma 3,zhs,30,待,e5be85,1
+Google Gemma 3,zhs,31,。,e38082,1
+Google Gemma 3,zht,1,人,e4baba,1
+Google Gemma 3,zht,2,人生,e4babae7949f,1
+Google Gemma 3,zht,3,而,e8808c,1
+Google Gemma 3,zht,4,自由,e887aae794b1,1
+Google Gemma 3,zht,5,，,efbc8c,1
+Google Gemma 3,zht,6,在,e59ca8,1
+Google Gemma 3,zht,7,尊,e5b08a,1
+Google Gemma 3,zht,8,嚴,e59ab4,1
+Google Gemma 3,zht,9,和,e5928c,1
+Google Gemma 3,zht,10,權,e6ac8a,1
+Google Gemma 3,zht,11,利,e588a9,1
+Google Gemma 3,zht,12,上一,e4b88ae4b880,1
+Google Gemma 3,zht,13,律,e5be8b,1
+Google Gemma 3,zht,14,平等,e5b9b3e7ad89,1
+Google Gemma 3,zht,15,。,e38082,1
+Google Gemma 3,zht,16,他們,e4bb96e58091,1
+Google Gemma 3,zht,17,賦,e8b3a6,1
+Google Gemma 3,zht,18,有,e69c89,1
+Google Gemma 3,zht,19,理,e79086,1
+Google Gemma 3,zht,20,性和,e680a7e5928c,1
+Google Gemma 3,zht,21,良,e889af,1
+Google Gemma 3,zht,22,心,e5bf83,1
+Google Gemma 3,zht,23,，,efbc8c,1
+Google Gemma 3,zht,24,並,e4b8a6,1
+Google Gemma 3,zht,25,應,e68789,1
+Google Gemma 3,zht,26,以,e4bba5,1
+Google Gemma 3,zht,27,兄弟,e58584e5bc9f,1
+Google Gemma 3,zht,28,關係,e9979ce4bf82,1
+Google Gemma 3,zht,29,的精神,e79a84e7b2bee7a59e,1
+Google Gemma 3,zht,30,相對,e79bb8e5b08d,1
+Google Gemma 3,zht,31,待,e5be85,1
+Google Gemma 3,zht,32,。,e38082,1
+Alibaba Qwen3,en,1,All,416c6c,1
+Alibaba Qwen3,en,2, human,2068756d616e,1
+Alibaba Qwen3,en,3, beings,206265696e6773,1
+Alibaba Qwen3,en,4, are,20617265,1
+Alibaba Qwen3,en,5, born,20626f726e,1
+Alibaba Qwen3,en,6, free,2066726565,1
+Alibaba Qwen3,en,7, and,20616e64,1
+Alibaba Qwen3,en,8, equal,20657175616c,1
+Alibaba Qwen3,en,9, in,20696e,1
+Alibaba Qwen3,en,10, dignity,206469676e697479,1
+Alibaba Qwen3,en,11, and,20616e64,1
+Alibaba Qwen3,en,12, rights,20726967687473,1
+Alibaba Qwen3,en,13,.,2e,1
+Alibaba Qwen3,en,14, They,2054686579,1
+Alibaba Qwen3,en,15, are,20617265,1
+Alibaba Qwen3,en,16, endowed,20656e646f776564,1
+Alibaba Qwen3,en,17, with,2077697468,1
+Alibaba Qwen3,en,18, reason,20726561736f6e,1
+Alibaba Qwen3,en,19, and,20616e64,1
+Alibaba Qwen3,en,20, conscience,20636f6e736369656e6365,1
+Alibaba Qwen3,en,21, and,20616e64,1
+Alibaba Qwen3,en,22, should,2073686f756c64,1
+Alibaba Qwen3,en,23, act,20616374,1
+Alibaba Qwen3,en,24, towards,20746f7761726473,1
+Alibaba Qwen3,en,25, one,206f6e65,1
+Alibaba Qwen3,en,26, another,20616e6f74686572,1
+Alibaba Qwen3,en,27, in,20696e,1
+Alibaba Qwen3,en,28, a,2061,1
+Alibaba Qwen3,en,29, spirit,20737069726974,1
+Alibaba Qwen3,en,30, of,206f66,1
+Alibaba Qwen3,en,31, brother,2062726f74686572,1
+Alibaba Qwen3,en,32,hood,686f6f64,1
+Alibaba Qwen3,en,33,.,2e,1
+Alibaba Qwen3,zhs,1,人,e4baba,1
+Alibaba Qwen3,zhs,2,人生,e4babae7949f,1
+Alibaba Qwen3,zhs,3,而,e8808c,1
+Alibaba Qwen3,zhs,4,自由,e887aae794b1,1
+Alibaba Qwen3,zhs,5,，在,efbc8ce59ca8,1
+Alibaba Qwen3,zhs,6,尊严,e5b08ae4b8a5,1
+Alibaba Qwen3,zhs,7,和,e5928c,1
+Alibaba Qwen3,zhs,8,权利,e69d83e588a9,1
+Alibaba Qwen3,zhs,9,上,e4b88a,1
+Alibaba Qwen3,zhs,10,一律,e4b880e5be8b,1
+Alibaba Qwen3,zhs,11,平等,e5b9b3e7ad89,1
+Alibaba Qwen3,zhs,12,。,e38082,1
+Alibaba Qwen3,zhs,13,他们,e4bb96e4bbac,1
+Alibaba Qwen3,zhs,14,赋,e8b58b,1
+Alibaba Qwen3,zhs,15,有,e69c89,1
+Alibaba Qwen3,zhs,16,理,e79086,1
+Alibaba Qwen3,zhs,17,性和,e680a7e5928c,1
+Alibaba Qwen3,zhs,18,良心,e889afe5bf83,1
+Alibaba Qwen3,zhs,19,，并,efbc8ce5b9b6,1
+Alibaba Qwen3,zhs,20,应,e5ba94,1
+Alibaba Qwen3,zhs,21,以,e4bba5,1
+Alibaba Qwen3,zhs,22,兄弟,e58584e5bc9f,1
+Alibaba Qwen3,zhs,23,关系,e585b3e7b3bb,1
+Alibaba Qwen3,zhs,24,的精神,e79a84e7b2bee7a59e,1
+Alibaba Qwen3,zhs,25,相对,e79bb8e5afb9,1
+Alibaba Qwen3,zhs,26,待,e5be85,1
+Alibaba Qwen3,zhs,27,。,e38082,1
+Alibaba Qwen3,zht,1,人,e4baba,1
+Alibaba Qwen3,zht,2,人生,e4babae7949f,1
+Alibaba Qwen3,zht,3,而,e8808c,1
+Alibaba Qwen3,zht,4,自由,e887aae794b1,1
+Alibaba Qwen3,zht,5,，在,efbc8ce59ca8,1
+Alibaba Qwen3,zht,6,尊,e5b08a,1
+Alibaba Qwen3,zht,7,嚴,e59ab4,1
+Alibaba Qwen3,zht,8,和,e5928c,1
+Alibaba Qwen3,zht,9,權利,e6ac8ae588a9,1
+Alibaba Qwen3,zht,10,上,e4b88a,1
+Alibaba Qwen3,zht,11,一律,e4b880e5be8b,1
+Alibaba Qwen3,zht,12,平等,e5b9b3e7ad89,1
+Alibaba Qwen3,zht,13,。,e38082,1
+Alibaba Qwen3,zht,14,他們,e4bb96e58091,1
+Alibaba Qwen3,zht,15,賦,e8b3a6,1
+Alibaba Qwen3,zht,16,有,e69c89,1
+Alibaba Qwen3,zht,17,理,e79086,1
+Alibaba Qwen3,zht,18,性和,e680a7e5928c,1
+Alibaba Qwen3,zht,19,良心,e889afe5bf83,1
+Alibaba Qwen3,zht,20,，,efbc8c,1
+Alibaba Qwen3,zht,21,並,e4b8a6,1
+Alibaba Qwen3,zht,22,應,e68789,1
+Alibaba Qwen3,zht,23,以,e4bba5,1
+Alibaba Qwen3,zht,24,兄弟,e58584e5bc9f,1
+Alibaba Qwen3,zht,25,關係,e9979ce4bf82,1
+Alibaba Qwen3,zht,26,的精神,e79a84e7b2bee7a59e,1
+Alibaba Qwen3,zht,27,相,e79bb8,1
+Alibaba Qwen3,zht,28,對,e5b08d,1
+Alibaba Qwen3,zht,29,待,e5be85,1
+Alibaba Qwen3,zht,30,。,e38082,1
+DeepSeek V3,en,1,All,416c6c,1
+DeepSeek V3,en,2, human,2068756d616e,1
+DeepSeek V3,en,3, beings,206265696e6773,1
+DeepSeek V3,en,4, are,20617265,1
+DeepSeek V3,en,5, born,20626f726e,1
+DeepSeek V3,en,6, free,2066726565,1
+DeepSeek V3,en,7, and,20616e64,1
+DeepSeek V3,en,8, equal,20657175616c,1
+DeepSeek V3,en,9, in,20696e,1
+DeepSeek V3,en,10, dignity,206469676e697479,1
+DeepSeek V3,en,11, and,20616e64,1
+DeepSeek V3,en,12, rights,20726967687473,1
+DeepSeek V3,en,13,.,2e,1
+DeepSeek V3,en,14, They,2054686579,1
+DeepSeek V3,en,15, are,20617265,1
+DeepSeek V3,en,16, endowed,20656e646f776564,1
+DeepSeek V3,en,17, with,2077697468,1
+DeepSeek V3,en,18, reason,20726561736f6e,1
+DeepSeek V3,en,19, and,20616e64,1
+DeepSeek V3,en,20, conscience,20636f6e736369656e6365,1
+DeepSeek V3,en,21, and,20616e64,1
+DeepSeek V3,en,22, should,2073686f756c64,1
+DeepSeek V3,en,23, act,20616374,1
+DeepSeek V3,en,24, towards,20746f7761726473,1
+DeepSeek V3,en,25, one,206f6e65,1
+DeepSeek V3,en,26, another,20616e6f74686572,1
+DeepSeek V3,en,27, in,20696e,1
+DeepSeek V3,en,28, a,2061,1
+DeepSeek V3,en,29, spirit,20737069726974,1
+DeepSeek V3,en,30, of,206f66,1
+DeepSeek V3,en,31, brother,2062726f74686572,1
+DeepSeek V3,en,32,hood,686f6f64,1
+DeepSeek V3,en,33,.,2e,1
+DeepSeek V3,zhs,1,人,e4baba,1
+DeepSeek V3,zhs,2,人生,e4babae7949f,1
+DeepSeek V3,zhs,3,而,e8808c,1
+DeepSeek V3,zhs,4,自由,e887aae794b1,1
+DeepSeek V3,zhs,5,，,efbc8c,1
+DeepSeek V3,zhs,6,在,e59ca8,1
+DeepSeek V3,zhs,7,尊严,e5b08ae4b8a5,1
+DeepSeek V3,zhs,8,和,e5928c,1
+DeepSeek V3,zhs,9,权利,e69d83e588a9,1
+DeepSeek V3,zhs,10,上一,e4b88ae4b880,1
+DeepSeek V3,zhs,11,律,e5be8b,1
+DeepSeek V3,zhs,12,平等,e5b9b3e7ad89,1
+DeepSeek V3,zhs,13,。,e38082,1
+DeepSeek V3,zhs,14,他们,e4bb96e4bbac,1
+DeepSeek V3,zhs,15,赋,e8b58b,1
+DeepSeek V3,zhs,16,有理,e69c89e79086,1
+DeepSeek V3,zhs,17,性和,e680a7e5928c,1
+DeepSeek V3,zhs,18,良心,e889afe5bf83,1
+DeepSeek V3,zhs,19,，,efbc8c,1
+DeepSeek V3,zhs,20,并,e5b9b6,1
+DeepSeek V3,zhs,21,应以,e5ba94e4bba5,1
+DeepSeek V3,zhs,22,兄弟,e58584e5bc9f,1
+DeepSeek V3,zhs,23,关系,e585b3e7b3bb,1
+DeepSeek V3,zhs,24,的精神,e79a84e7b2bee7a59e,1
+DeepSeek V3,zhs,25,相对,e79bb8e5afb9,1
+DeepSeek V3,zhs,26,待,e5be85,1
+DeepSeek V3,zhs,27,。,e38082,1
+DeepSeek V3,zht,1,人,e4baba,1
+DeepSeek V3,zht,2,人生,e4babae7949f,1
+DeepSeek V3,zht,3,而,e8808c,1
+DeepSeek V3,zht,4,自由,e887aae794b1,1
+DeepSeek V3,zht,5,，,efbc8c,1
+DeepSeek V3,zht,6,在,e59ca8,1
+DeepSeek V3,zht,7,尊,e5b08a,1
+DeepSeek V3,zht,8,嚴,e59ab4,1
+DeepSeek V3,zht,9,和,e5928c,1
+DeepSeek V3,zht,10,權利,e6ac8ae588a9,1
+DeepSeek V3,zht,11,上一,e4b88ae4b880,1
+DeepSeek V3,zht,12,律,e5be8b,1
+DeepSeek V3,zht,13,平等,e5b9b3e7ad89,1
+DeepSeek V3,zht,14,。,e38082,1
+DeepSeek V3,zht,15,他們,e4bb96e58091,1
+DeepSeek V3,zht,16,賦,e8b3a6,1
+DeepSeek V3,zht,17,有理,e69c89e79086,1
+DeepSeek V3,zht,18,性和,e680a7e5928c,1
+DeepSeek V3,zht,19,良心,e889afe5bf83,1
+DeepSeek V3,zht,20,，,efbc8c,1
+DeepSeek V3,zht,21,並,e4b8a6,1
+DeepSeek V3,zht,22,應,e68789,1
+DeepSeek V3,zht,23,以,e4bba5,1
+DeepSeek V3,zht,24,兄弟,e58584e5bc9f,1
+DeepSeek V3,zht,25,關係,e9979ce4bf82,1
+DeepSeek V3,zht,26,的精神,e79a84e7b2bee7a59e,1
+DeepSeek V3,zht,27,相對,e79bb8e5b08d,1
+DeepSeek V3,zht,28,待,e5be85,1
+DeepSeek V3,zht,29,。,e38082,1

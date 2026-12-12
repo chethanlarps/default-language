@@ -1,0 +1,7 @@
+tokenizer,built_in,english,simplified_chinese,traditional_chinese,simplified_div_english,traditional_div_simplified
+"OpenAI cl100k_base (GPT-4, GPT-3.5)",US,27182,50811,58198,1.87,1.15
+Meta Llama 3,US,27171,34811,36651,1.28,1.05
+OpenAI o200k_base (GPT-4o),US,26873,33555,38098,1.25,1.14
+Google Gemma 3,US,27114,29243,30460,1.08,1.04
+Alibaba Qwen3,China,27621,27704,31652,1.0,1.14
+DeepSeek V3,China,27041,25396,28734,0.94,1.13
