@@ -136,6 +136,59 @@ input[type=number]{font:inherit;font-size:15px;width:92px;padding:8px 14px;borde
 .cite{font-size:16px;padding-left:2em;text-indent:-2em;margin-bottom:12px;max-width:74ch;color:#C5CEF0}
 ul{padding-left:1.1em;margin:0 0 16px} li{margin-bottom:10px} li b{font-weight:600;color:#fff}
 footer{border-top:1px solid var(--line);color:var(--soft);padding:30px 0 44px;font-size:15px}
+
+/* history blocks */
+.hb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center;margin-top:84px}
+#history h2 + .hb{margin-top:40px}
+.hb.flip > :first-child{order:2}
+.hb.full{grid-template-columns:1fr;gap:36px}
+.hb h3{font-family:var(--display);font-weight:400;font-size:clamp(28px,3.2vw,40px);line-height:1.08;margin:0 0 14px;color:#fff}
+.hb p{color:#C5CEF0;max-width:62ch}
+.hb .panel{margin:0}
+.stackwrap{display:grid;gap:8px;justify-items:center}
+.stack{perspective:1200px;height:330px;width:100%;display:grid;place-items:center}
+.stack ol{list-style:none;margin:60px 0 0;padding:0;position:relative;width:230px;height:230px;transform:rotateX(58deg) rotateZ(-40deg);transform-style:preserve-3d}
+.stack li{position:absolute;inset:0;margin:0;border-radius:26px;border:1px solid rgba(255,255,255,.35);transform:translateZ(calc(var(--n)*62px));transition:transform 1.1s cubic-bezier(.2,.8,.2,1) calc(var(--n)*160ms),opacity .8s calc(var(--n)*160ms)}
+.stack li:nth-child(1){background:rgba(124,136,181,.55)}
+.stack li:nth-child(2){background:rgba(91,140,255,.6);box-shadow:0 0 40px rgba(91,140,255,.5)}
+.stack li:nth-child(3){background:rgba(160,107,255,.6);box-shadow:0 0 40px rgba(160,107,255,.5)}
+.stack li:nth-child(4){background:rgba(255,77,109,.7);box-shadow:0 0 50px rgba(255,77,109,.7)}
+.reveal:not(.in) .stack li{transform:translateZ(0);opacity:0}
+.legend{list-style:none;padding:0;margin:0;font-size:14.5px;color:#DCE3FA}
+.legend li{margin:0 0 7px;display:flex;align-items:center;gap:10px}
+.legend i{width:12px;height:12px;border-radius:4px;flex:none}
+.demo .drow{padding:16px 0;border-top:1px solid var(--line)}
+.demo .drow:first-child{border-top:0;padding-top:0}
+.demo .drow:last-child{padding-bottom:0}
+.demo small{display:flex;justify-content:space-between;gap:10px;color:var(--soft);font-size:13.5px;margin-bottom:10px}
+.demo .split{font-size:42px;row-gap:.6em;padding-bottom:.35em}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.stats > div{border:1px solid var(--line);border-radius:28px;padding:28px 32px;background:var(--glass)}
+.stats b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(64px,9vw,128px);line-height:.9;background:linear-gradient(120deg,#fff,#9DB8FF 60%,#7FF0DC);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.stats span{color:var(--soft);font-size:15.5px;display:block;max-width:34ch;margin-top:8px}
+.split2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.ask{font-family:var(--display);font-size:clamp(40px,5.4vw,76px);line-height:1;color:#fff !important;margin:0;text-wrap:balance;background:linear-gradient(120deg,#FFD166,#FF8FA3);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.versus{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.vcard{border-radius:22px;padding:22px;border:1px solid rgba(91,140,255,.5);background:rgba(91,140,255,.1)}
+.vcard small{display:block;font-weight:600;font-size:14px;color:#9DB8FF;margin-bottom:8px}
+.vcard p{margin:0;color:#fff;font-size:17px;line-height:1.4}
+.vcard.hid{border-style:dashed;border-color:rgba(255,77,109,.7);background:rgba(255,77,109,.08)}
+.vcard.hid small{color:#FF8FA3}
+blockquote{margin:22px 0 0;padding:0 0 0 22px;border-left:3px solid var(--gold);font-family:var(--display);font-size:clamp(28px,3.2vw,42px);line-height:1.08;color:#fff}
+blockquote cite{display:block;font:500 14px var(--sans);color:var(--soft);margin-top:12px;font-style:normal}
+.shl{color:var(--soft) !important;font-size:14.5px;margin:0 0 18px}
+.shrow{display:grid;grid-template-columns:150px 1fr 76px;gap:14px;align-items:center;padding:10px 0;font-size:14.5px;color:#DCE3FA}
+.shrow div{height:26px;border-radius:26px;background:rgba(255,255,255,.07);overflow:hidden}
+.shrow i{display:block;height:100%;width:0;border-radius:26px;background:linear-gradient(90deg,#0FA58C,#5CF0D6);box-shadow:0 0 22px rgba(63,224,197,.6);transition:width 1.4s cubic-bezier(.2,.8,.2,1) .3s}
+.shrow i.old{background:linear-gradient(90deg,#C22F4E,#FF7A93);box-shadow:0 0 22px rgba(255,77,109,.6)}
+.shrow b{font-family:var(--display);font-weight:400;font-size:34px;line-height:1;text-align:right;color:#fff}
+@media (max-width:760px){
+  .hb,.split2{grid-template-columns:1fr;gap:28px;margin-top:56px}
+  .hb.flip > :first-child{order:0}
+  .stats,.versus{grid-template-columns:1fr}
+  .shrow{grid-template-columns:110px 1fr 62px}
+  .demo .split{font-size:34px}
+}
 @media (prefers-reduced-motion:no-preference){
   .aurora i{animation:roam 22s ease-in-out infinite alternate}
   .aurora i:nth-child(2){animation-duration:28s;animation-direction:alternate-reverse}
@@ -252,14 +305,54 @@ footer{border-top:1px solid var(--line);color:var(--soft);padding:30px 0 44px;fo
 </div></section>
 
 <section id="history"><div class="wrap">
-<div class="two"><div><h2>Historical background</h2></div>
-<div class="prose">
-<p>Thomas Mullaney argues that Chinese computing has always been compensatory, meaning Chinese had to be adapted to machines built around someone else's language. English set the design of the keyboard and the basic assumptions of the computer, a world he calls one of "foundational provincialism" (Mullaney, 2024, p. 183). So Chinese users and engineers had to build extra layers on top, such as the input method editor (IME), software that turns letters typed on a keyboard into Chinese characters. The same pattern shows up in how characters were encoded. The Unicode Consortium's history of Han unification (n.d.) describes how characters shared by Chinese, Japanese, and Korean were merged into one code system, a decision made by standards committees that most users never see.</p>
-<p>This history matters for humanistic reasons, not only technical ones. A language is not just a tool for sending information. It carries a community's way of dividing up meaning. Chinese is written without spaces between words, so any computer system has to decide where one unit of meaning ends and the next begins. A tokenizer makes that decision automatically. In our data, one US-built tokenizer (OpenAI's cl100k_base) cuts 尊严 ("dignity") into 4 pieces with no meaning, while the English word "dignity" stays whole. The Chinese-built tokenizers keep 尊严 together, but they follow what is common, not what makes sense: DeepSeek V3 cuts 理性 ("reason") right down the middle. So "cheaper" does not mean "better at reading Chinese."</p>
-<p>The effects also reach beyond language and into money and access. Companies charge by the token, and tokens also decide how fast a model answers and how much text it can hold at once (Petrov, 2023; Ahia et al., 2023). When a tokenizer needs 87% more tokens for Chinese than for English, Chinese speakers pay more and can fit less into each request. Our data also shows a second gap inside the Chinese-speaking world: Traditional Chinese, used in Taiwan and Hong Kong, costs 4% to 15% more tokens than Simplified under all six tokenizers. That raises a question we want to explore: whose Chinese is treated as the default?</p>
-<p>To us, tokenization looks like the next chapter of Mullaney's story, but with a key difference. A user can see an IME and choose which one to use. A tokenizer is hidden, chosen by the company, and tied to what the user pays. This connects to the language politics we studied in class. Cao (2025) argues that chatbots that look multilingual can still hide what she calls "ideological monolingualism," because the same Western-shaped political vocabulary appears no matter which language you ask in. Her conclusion is blunt: "There is no language equity in LLMs" (Cao, 2025, p. 14). She explains that languages with less training data cost more to build for, so developers have little reason to improve them (p. 14). That is a different kind of cost from ours, but it follows the same logic. Cao starts her analysis at the level of tokens and embeddings, and she describes tokens as "nothing but units of representation" (p. 5). Our project looks closely at that first step and asks whether the way text is cut up is already unequal before the model starts predicting anything.</p>
-<p>Mullaney also makes it hard to tell a simple story where Chinese is only a victim of technology. Chinese typists in the Mao era were already using a kind of predictive text decades ago (Mcclure, 2012), and our data fits this complexity, since the Chinese-built tokenizers reach parity. The unfairness is also not fixed. OpenAI's newer tokenizer cut its extra Chinese cost from 87% to 25%, which suggests the gap is a design choice that can be changed. That turns it into an ethical question about who is responsible for hidden infrastructure, not just a technical one. Mullaney's book stops short of language models, so applying it to tokenization is our own extension.</p>
-</div></div>
+<h2>Historical background</h2>
+
+<div class="hb">
+  <div><h3>Built for English first</h3><p>Thomas Mullaney argues that Chinese computing has always been compensatory, meaning Chinese had to be adapted to machines built around someone else's language. English set the design of the keyboard and the basic assumptions of the computer, a world he calls one of "foundational provincialism" (Mullaney, 2024, p. 183). So Chinese users and engineers had to build extra layers on top, such as the input method editor (IME), software that turns letters typed on a keyboard into Chinese characters. The same pattern shows up in how characters were encoded. The Unicode Consortium's history of Han unification (n.d.) describes how characters shared by Chinese, Japanese, and Korean were merged into one code system, a decision made by standards committees that most users never see.</p></div>
+  <div class="stackwrap" aria-hidden="true">
+    <div class="stack"><ol><li style="--n:0"></li><li style="--n:1"></li><li style="--n:2"></li><li style="--n:3"></li></ol></div>
+    <ul class="legend">
+      <li><i style="background:#FF4D6D"></i>Tokenizer</li>
+      <li><i style="background:#A06BFF"></i>Unicode and Han unification</li>
+      <li><i style="background:#5B8CFF"></i>Input method editor (IME)</li>
+      <li><i style="background:#7C88B5"></i>Keyboard and computer designed around English</li>
+    </ul>
+  </div>
+</div>
+
+<div class="hb flip">
+  <div><h3>Why it matters</h3><p>This history matters for humanistic reasons, not only technical ones. A language is not just a tool for sending information. It carries a community's way of dividing up meaning. Chinese is written without spaces between words, so any computer system has to decide where one unit of meaning ends and the next begins. A tokenizer makes that decision automatically. In our data, one US-built tokenizer (OpenAI's cl100k_base) cuts 尊严 ("dignity") into 4 pieces with no meaning, while the English word "dignity" stays whole. The Chinese-built tokenizers keep 尊严 together, but they follow what is common, not what makes sense: DeepSeek V3 cuts 理性 ("reason") right down the middle. So "cheaper" does not mean "better at reading Chinese."</p></div>
+  <div class="panel demo" id="histDemo"></div>
+</div>
+
+<div class="hb full">
+  <div class="stats">
+    <div><b id="stA"></b><span>more tokens for Chinese than English under OpenAI's cl100k_base</span></div>
+    <div><b id="stB"></b><span>more tokens for Traditional than Simplified Chinese, under all 6 tokenizers</span></div>
+  </div>
+  <div class="split2"><div><h3>Cost and access</h3><p>The effects also reach beyond language and into money and access. Companies charge by the token, and tokens also decide how fast a model answers and how much text it can hold at once (Petrov, 2023; Ahia et al., 2023). When a tokenizer needs 87% more tokens for Chinese than for English, Chinese speakers pay more and can fit less into each request. Our data also shows a second gap inside the Chinese-speaking world: Traditional Chinese, used in Taiwan and Hong Kong, costs 4% to 15% more tokens than Simplified under all six tokenizers. That raises a question we want to explore: whose Chinese is treated as the default?</p></div>
+  <p class="ask">Whose Chinese is treated as the default?</p></div>
+</div>
+
+<div class="hb">
+  <div><h3>Hidden infrastructure</h3><p>To us, tokenization looks like the next chapter of Mullaney's story, but with a key difference. A user can see an IME and choose which one to use. A tokenizer is hidden, chosen by the company, and tied to what the user pays. This connects to the language politics we studied in class. Cao (2025) argues that chatbots that look multilingual can still hide what she calls "ideological monolingualism," because the same Western-shaped political vocabulary appears no matter which language you ask in. Her conclusion is blunt: "There is no language equity in LLMs" (Cao, 2025, p. 14). She explains that languages with less training data cost more to build for, so developers have little reason to improve them (p. 14). That is a different kind of cost from ours, but it follows the same logic. Cao starts her analysis at the level of tokens and embeddings, and she describes tokens as "nothing but units of representation" (p. 5). Our project looks closely at that first step and asks whether the way text is cut up is already unequal before the model starts predicting anything.</p></div>
+  <div>
+    <div class="versus">
+      <div class="vcard"><small>Input method editor</small><p>A user can see it and choose which one to use.</p></div>
+      <div class="vcard hid"><small>Tokenizer</small><p>Hidden, chosen by the company, and tied to what the user pays.</p></div>
+    </div>
+    <blockquote>"There is no language equity in LLMs"<cite>Cao, 2025, p. 14</cite></blockquote>
+  </div>
+</div>
+
+<div class="hb flip">
+  <div><h3>Not a simple story</h3><p>Mullaney also makes it hard to tell a simple story where Chinese is only a victim of technology. Chinese typists in the Mao era were already using a kind of predictive text decades ago (Mcclure, 2012), and our data fits this complexity, since the Chinese-built tokenizers reach parity. The unfairness is also not fixed. OpenAI's newer tokenizer cut its extra Chinese cost from 87% to 25%, which suggests the gap is a design choice that can be changed. That turns it into an ethical question about who is responsible for hidden infrastructure, not just a technical one. Mullaney's book stops short of language models, so applying it to tokenization is our own extension.</p></div>
+  <div class="panel shrink">
+    <p class="shl">Extra tokens for Chinese, OpenAI tokenizers</p>
+    <div class="shrow"><span>cl100k_base</span><div><i id="shA" class="old"></i></div><b id="shAn"></b></div>
+    <div class="shrow"><span>o200k_base (newer)</span><div><i id="shB"></i></div><b id="shBn"></b></div>
+  </div>
+</div>
 </div></section>
 
 <section id="method"><div class="wrap">
@@ -458,6 +551,27 @@ $("rand").onclick=()=>{sid=1+Math.floor(Math.random()*N);browse();};
 $("worst").onclick=()=>{let best=0,bi=0;const s=DATA.splits.cl100k_base;for(let i=0;i<N;i++){const r=s.zhs[i].length/s.en[i].length;if(r>best){best=r;bi=i;}}sid=bi+1;browse();};
 browse();
 
+
+/* history section visuals, all computed from the data */
+(function(){
+  function sub(text,lens,needle){ const b=enc.encode(text), i=text.indexOf(needle), s=enc.encode(text.slice(0,i)).length, e=s+enc.encode(needle).length;
+    let o=0,a=null,z=null; const out=[]; for(const n of lens){ const st=o,en=o+n; o=en; if(en<=s||st>=e) continue; if(a===null)a=st; z=en; out.push(n); }
+    return {text:tryDec(b.subarray(a,z))||needle,lens:out}; }
+  const host=$("histDemo");
+  [["cl100k_base","en","dignity","English"],["cl100k_base","zhs","尊严","Chinese"],["deepseekv3","zhs","尊严","Chinese"],["deepseekv3","zhs","理性","Chinese"]].forEach(([id,k,w,ln],n)=>{
+    const r=sub(DATA.udhr_text[k],DATA.udhr[id][k],w), t=T.find(x=>x.id===id), d=document.createElement("div"); d.className="drow";
+    d.innerHTML=`<small><span><span class="dot ${t.built}"></span>${short(t)}, ${ln}</span><span>${r.lens.length} ${r.lens.length===1?"token":"tokens"}</span></small><div class="split"></div>`;
+    host.appendChild(d); const sp=d.querySelector(".split"); sp.dataset.wait=500+n*250; draw(sp,r.text.trim()===r.text?r.text:r.text,r.lens);
+  });
+  const tot=DATA.totals, pct=(a,b)=>Math.round((a/b-1)*100);
+  const A=pct(tot.cl100k_base.zhs,tot.cl100k_base.en), B=pct(tot.o200k_base.zhs,tot.o200k_base.en);
+  const tr=T.map(t=>pct(tot[t.id].zht,tot[t.id].zhs));
+  $("stA").textContent="+"+A+"%"; $("stB").textContent=Math.min(...tr)+"% to "+Math.max(...tr)+"%";
+  $("shAn").textContent="+"+A+"%"; $("shBn").textContent="+"+B+"%";
+  const grow=()=>{ $("shA").style.width="100%"; $("shB").style.width=(B/A*100)+"%"; };
+  if(calm) grow(); else new IntersectionObserver((es,o)=>{ if(es[0].isIntersecting){ grow(); o.disconnect(); } },{threshold:.4}).observe($("shA").closest(".panel"));
+})();
+
 /* the hero plays through the tokenizers until someone takes over */
 const playBtn=$("play"), auto=$("auto"), DUR=4200; let timer=null;
 function step(){ const i=T.findIndex(x=>x.id===hTok); hTok=T[(i+1)%T.length].id; setHeroTok(hTok); hero(); runBar(); }
@@ -491,7 +605,7 @@ field();
 /* reveal on scroll, replay the chart when it arrives, progress bar, nav highlight */
 if(!calm){
   const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); if(e.target.contains($("chart"))) chart(); io.unobserve(e.target); } }),{threshold:.1});
-  document.querySelectorAll("section h2, section .prose, section .panel, section .cols, section .cite").forEach(el=>{ el.classList.add("reveal"); io.observe(el); });
+  document.querySelectorAll("section h2, section .prose, section .panel:not(.hb .panel), section .cols, section .cite, section .hb").forEach(el=>{ el.classList.add("reveal"); io.observe(el); });
 }
 const prog=$("progress"), links=[...document.querySelectorAll(".top a[href^='#']")].slice(1);
 addEventListener("scroll",()=>{ const h=document.documentElement; prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%";
